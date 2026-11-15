@@ -46,18 +46,38 @@ Ponowne uruchomienie zakończyło uczenie po 46 epokach, uzyskując Accuracy 0.9
 ## Struktura repozytorium
 ```text
 .
-├── README.md
-├── requirements.txt
-├── pyproject.toml
-├── .gitignore
-├── notebooks/detekcja_pulsarow_MLP_notebook.ipynb
-├── data/README.md
-├── presentation/pulsar_presentation.pptx
-├── src/pulsar_detection/{__init__,data_processing,model,evaluation}.py
-├── tests/test_{data_processing,model,evaluation}.py
-├── scripts/validate_notebook.py
-├── results/
-└── docs/
+├── README.md                       # Opis projektu i instrukcja uruchomienia
+├── requirements.txt                # Lista wymaganych bibliotek Python
+├── pyproject.toml                  # Konfiguracja projektu i pakietu Python
+├── .gitignore                      # Pliki i foldery pomijane przez Git
+│
+├── notebooks/
+│   └── detekcja_pulsarow_MLP_notebook.ipynb  # Oryginalny notebook z eksperymentem
+│
+├── data/
+│   └── README.md                   # Opis danych i sposób ich przygotowania
+│
+├── presentation/
+│   └── pulsar_presentation.pptx     # Prezentacja projektu i wyników
+│
+├── src/
+│   └── pulsar_detection/
+│       ├── __init__.py             # Inicjalizacja pakietu Python
+│       ├── data_processing.py      # Wczytywanie i przetwarzanie danych
+│       ├── model.py                # Architektura sieci neuronowej MLP
+│       └── evaluation.py           # Obliczanie metryk i ocena modelu
+│
+├── tests/
+│   ├── test_data_processing.py     # Testy przetwarzania danych
+│   ├── test_model.py               # Testy architektury modelu
+│   └── test_evaluation.py          # Testy metryk i ewaluacji
+│
+├── scripts/
+│   └── validate_notebook.py        # Skrypt sprawdzający poprawność notebooka
+│
+├── results/                        # Wyniki testów i walidacji projektu
+│
+└── docs/                           # Dokumentacja techniczna i metodologia
 ```
 Zakres odpowiedzialności katalogów opisano w [dokumentacji struktury](docs/project_structure.md). Nie dodano LICENSE do czasu weryfikacji praw; MIT jest propozycją wyłącznie dla kodu, do którego właściciel ma odpowiednie uprawnienia.
 
