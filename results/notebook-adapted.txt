@@ -1,0 +1,10 @@
+{
+  "mode": "adapted",
+  "schema_validation": "passed",
+  "success": true,
+  "adaptations": [
+    "input filenames",
+    "CSV delimiter"
+  ],
+  "original_unchanged": true
+}

@@ -1,0 +1,5 @@
+Original notebook: nbformat schema validation passed.
+Execution copy: failed with FileNotFoundError: [Errno 2] No such file or directory: train.csv.
+The original source also expects semicolon-separated CSVs; supplied CSVs use commas.
+Adapted execution copy: passed; see notebook-adapted.txt and validation.md.
+Verbose original traceback is retained locally and excluded from Git.

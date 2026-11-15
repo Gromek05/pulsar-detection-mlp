@@ -1,0 +1,28 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.9.6, pytest-8.4.2, pluggy-1.6.0 -- /Users/adrian/Desktop/pulsar-detection-mlp/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/adrian/Desktop/pulsar-detection-mlp
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 18 items
+
+tests/test_data_processing.py::test_supplied_data PASSED                 [  5%]
+tests/test_data_processing.py::test_invalid_data[schema] PASSED          [ 11%]
+tests/test_data_processing.py::test_invalid_data[label] PASSED           [ 16%]
+tests/test_data_processing.py::test_invalid_data[infinity] PASSED        [ 22%]
+tests/test_data_processing.py::test_invalid_data[empty_column] PASSED    [ 27%]
+tests/test_data_processing.py::test_invalid_data[text] PASSED            [ 33%]
+tests/test_data_processing.py::test_invalid_data[empty] PASSED           [ 38%]
+tests/test_data_processing.py::test_train_only_preprocessing PASSED      [ 44%]
+tests/test_evaluation.py::test_known_metrics_and_threshold PASSED        [ 50%]
+tests/test_evaluation.py::test_invalid_predictions[y0-p0] PASSED         [ 55%]
+tests/test_evaluation.py::test_invalid_predictions[y1-p1] PASSED         [ 61%]
+tests/test_evaluation.py::test_invalid_predictions[y2-p2] PASSED         [ 66%]
+tests/test_evaluation.py::test_invalid_predictions[y3-p3] PASSED         [ 72%]
+tests/test_evaluation.py::test_invalid_predictions[y4-p4] PASSED         [ 77%]
+tests/test_evaluation.py::test_invalid_predictions[y5-p5] PASSED         [ 83%]
+tests/test_evaluation.py::test_invalid_predictions[y6-p6] PASSED         [ 88%]
+tests/test_evaluation.py::test_invalid_threshold PASSED                  [ 94%]
+tests/test_model.py::test_model_dimensions_and_architecture PASSED       [100%]
+
+============================= 18 passed in 28.52s ==============================

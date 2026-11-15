@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+.DS_Store
+results/runs/
+
+# Pliki tymczasowe edytorów i lokalne sekrety
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.env.*
+!.env.example
+
+# Lokalne logi instalacji i szczegółowy ślad błędu zależny od komputera
+/results/install-*.txt
+/results/notebook-original.txt
+
+# Opcjonalny eksport notebooka podczas pracy interaktywnej
+predictions_test.csv
+
+# Dane CSV pozostają lokalne i nie są przeznaczone do publikacji
+*.csv
