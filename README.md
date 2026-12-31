@@ -1,3 +1,40 @@
+# Pulsar Detection Using a Neural Network
+
+## English Overview
+
+An academic machine learning project focused on binary classification of pulsar candidates using a Multi-Layer Perceptron (MLP) implemented in PyTorch.
+
+### Project Scope
+
+- Astronomical data analysis
+- Data preprocessing and feature standardization
+- Imbalanced binary classification
+- Neural network training
+- Model evaluation and visualization
+- Testing of supporting Python modules
+
+### Technologies
+
+Python, PyTorch, NumPy, pandas, scikit-learn, Matplotlib, seaborn, Jupyter Notebook and pytest.
+
+### Validation Results
+
+| Metric | Value |
+|---|---:|
+| Accuracy | 97.49% |
+| Precision | 83.87% |
+| Recall | 90.04% |
+| F1-score | 86.85% |
+| ROC-AUC | Approximately 0.977 |
+
+These results were obtained during a subsequent execution of the original experiment with adapted data input. They represent validation performance, not independent test performance.
+
+The original datasets are not included in this repository because redistribution rights have not been confirmed.
+
+Full methodology, experimental results, reproducibility instructions and limitations are documented in Polish below.
+
+---
+
 # Wykrywanie pulsarów za pomocą sieci MLP
 
 ## Cel projektu
